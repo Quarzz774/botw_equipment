@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "botw_equipment",
+	"version": "${version}",
+	"name": "BotW_Equipment",
+	"description": "Several equipment items straight out of BotW!",
+	"authors": [
+		"Quarzz774"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net",
+		"sources": "https://github.com/BotW_Equipment/BOTW_Equipment"
+	},
+	"license": "MIT",
+	"icon": "assets/botw_equipment/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.quarzz774.botw_equipment.BotW_Equipment"
+		],
+		"fabric-datagen": [
+			"net.quarzz774.botw_equipment.BotW_EquipmentDataGenerator"
+		],
+      "client": [
+        "net.quarzz774.botw_equipment.BotW_EquipmentClient"
+      ]
+	},
+	"mixins": [
+		"botw_equipment.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
